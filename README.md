@@ -63,8 +63,3 @@ Runtime state is stored under `data/` and ignored by Git. `__pycache__/` and `.e
 1. Create a bot with BotFather and copy the token into `TELEGRAM_BOT_TOKEN`.
 2. Send a message to your bot from the Telegram account or group that should receive alerts.
 3. Open `https://api.telegram.org/bot<token>/getUpdates` in a browser and copy the `chat.id` value into `TELEGRAM_CHAT_IDS`.
-
-
-## License
-
-No license has been selected yet. Add one before publishing if you want others to use or modify the code.
