@@ -2,6 +2,10 @@
 
 A small Python agent that watches a Gmail inbox for messages from one sender, asks a Groq chat model whether each message is important, and sends Telegram alerts for important email.
 
+
+https://github.com/user-attachments/assets/de8ac718-93f8-4eb6-9b79-6778f672fd78
+
+
 ## Features
 
 - Monitors Gmail through IMAP over SSL.
